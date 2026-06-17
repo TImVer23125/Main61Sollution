@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="Project36/Project36.vcxproj" />
+  <Project Path="Task02/Task02.vcxproj" />
 </Solution>
